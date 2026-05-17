@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>التصويت على خيارات الأراضي</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#eef2f7;
+    margin:0;
+    padding:30px;
+    color:#222;
+}
+.container{
+    max-width:1100px;
+    margin:auto;
+}
+h1{
+    text-align:center;
+    margin-bottom:10px;
+}
+.subtitle{
+    text-align:center;
+    color:#666;
+    margin-bottom:35px;
+}
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+.card{
+    background:white;
+    border-radius:18px;
+    padding:22px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+    transition:0.2s;
+}
+.card:hover{
+    transform:translateY(-4px);
+}
+h2{
+    margin-top:0;
+    color:#0b5cab;
+}
+.price{
+    font-size:26px;
+    font-weight:bold;
+    color:#0b8f4d;
+    margin:15px 0;
+}
+.section{
+    margin-bottom:12px;
+    line-height:1.7;
+}
+.vote{
+    margin-top:20px;
+    background:#f3f6fb;
+    padding:15px;
+    border-radius:12px;
+}
+button{
+    margin-top:30px;
+    width:100%;
+    padding:16px;
+    border:none;
+    background:#0b5cab;
+    color:white;
+    font-size:18px;
+    border-radius:12px;
+    cursor:pointer;
+}
+button:hover{
+    background:#094a8a;
+}
+.note{
+    text-align:center;
+    color:#777;
+    margin-top:20px;
+}
+a{
+    color:#0b5cab;
+    text-decoration:none;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>التصويت على خيارات الأراضي</h1>
+<p class="subtitle">يرجى مراجعة الخيارات التالية ثم اختيار الأرض الأنسب</p>
+
+<form>
+
+<div class="cards">
+
+<div class="card">
+<h2>الخيار الأول – بشنطرة</h2>
+<div class="price">35 USD</div>
+
+<div class="section"><strong>المساحة:</strong> 5,200 م²</div>
+
+<div class="section">
+<strong>المميزات:</strong><br>
+• متوفر صرف وماء وكهرباء<br>
+• تمام المحضر 2400 سهم
+</div>
+
+<div class="section">
+<strong>الموقع:</strong><br>
+<a href="https://maps.app.goo.gl/i7a6MJnQBURuQ1FM8" target="_blank">عرض الموقع على الخرائط</a>
+</div>
+
+<div class="vote">
+<label>
+<input type="radio" name="vote" value="الخيار الأول">
+ اختيار هذا الخيار
+</label>
+</div>
+</div>
+
+<div class="card">
+<h2>الخيار الثاني – جمعية طلس</h2>
+<div class="price">25 USD</div>
+
+<div class="section"><strong>المساحة:</strong> 7,200 م²</div>
+
+<div class="section">
+<strong>المميزات:</strong><br>
+• لا يتوفر صرف وماء وكهرباء<br>
+• تمام المحضر 2400 سهم
+</div>
+
+<div class="section">
+<strong>الموقع:</strong><br>
+<a href="https://maps.app.goo.gl/kCDJGoxPKf5wbnyy5" target="_blank">عرض الموقع على الخرائط</a>
+</div>
+
+<div class="vote">
+<label>
+<input type="radio" name="vote" value="الخيار الثاني">
+ اختيار هذا الخيار
+</label>
+</div>
+</div>
+
+<div class="card">
+<h2>الخيار الثالث – آخر شارع آسيا طرف حريتان</h2>
+<div class="price">55 USD (+ بازار)</div>
+
+<div class="section"><strong>المساحة:</strong> 4,200 م² قابلة للتوسع حتى 6,200 م²</div>
+
+<div class="section">
+<strong>المميزات:</strong><br>
+• لا يتوفر صرف وماء وكهرباء<br>
+• تمام المحضر 2400 سهم
+</div>
+
+<div class="section">
+<strong>الموقع:</strong><br>
+<a href="https://maps.app.goo.gl/mTKJggur3mBejkZZ7" target="_blank">عرض الموقع على الخرائط</a>
+</div>
+
+<div class="vote">
+<label>
+<input type="radio" name="vote" value="الخيار الثالث">
+ اختيار هذا الخيار
+</label>
+</div>
+</div>
+
+</div>
+
+<button type="submit">إرسال التصويت</button>
+
+</form>
+
+<p class="note">
+يمكن رفع هذه الصفحة على أي استضافة مجانية مثل Netlify أو GitHub Pages ومشاركتها مع الأعضاء.
+</p>
+
+</div>
+
+</body>
+</html>
